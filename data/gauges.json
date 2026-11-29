@@ -4,43 +4,43 @@
    "pair": "XLY/XLP",
    "label": "Discretionary vs staples",
    "rising_means": "risk on",
-   "m1": -1.37,
-   "m3": -5.66
+   "m1": -2.53,
+   "m3": -5.63
   },
   {
    "pair": "IWM/SPY",
    "label": "Small vs large caps",
    "rising_means": "risk on / broadening",
-   "m1": 2.7,
-   "m3": -4.75
+   "m1": 3.21,
+   "m3": -2.21
   },
   {
    "pair": "RSP/SPY",
    "label": "Equal vs cap weight",
    "rising_means": "broadening (average stock beating the giants)",
-   "m1": 4.85,
-   "m3": 2.67
+   "m1": 6.5,
+   "m3": 4.53
   },
   {
    "pair": "SMH/SPY",
    "label": "Semis vs S&P 500",
    "rising_means": "risk on (growth leading)",
-   "m1": -16.1,
-   "m3": -18.16
+   "m1": -17.8,
+   "m3": -15.96
   },
   {
    "pair": "SPY/TLT",
    "label": "Stocks vs long bonds",
    "rising_means": "risk on",
-   "m1": -5.87,
-   "m3": -4.09
+   "m1": -6.02,
+   "m3": -3.46
   },
   {
    "pair": "XLV/SPY",
    "label": "Health care vs S&P 500",
    "rising_means": "defensive",
-   "m1": 9.71,
-   "m3": 13.45
+   "m1": 8.68,
+   "m3": 13.68
   }
  ],
  "meta": [
@@ -50,11 +50,11 @@
   },
   {
    "label": "Closes as of",
-   "value": "2026-11-24"
+   "value": "2026-11-27"
   },
   {
    "label": "Built",
-   "value": "2026-11-25T00:55:44+00:00"
+   "value": "2026-11-29T23:00:39+00:00"
   },
   {
    "label": "Made by",

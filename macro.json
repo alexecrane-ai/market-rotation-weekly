@@ -1,24 +1,24 @@
 {
   "created_by": "trader-macro",
-  "created_at": "2026-11-25T00:55:44+00:00",
-  "as_of": "2026-11-24",
+  "created_at": "2026-11-29T23:00:39+00:00",
+  "as_of": "2026-11-27",
   "source": "Yahoo Finance daily closes (free, unofficial, can lag)",
   "indexes": {
     "SPY": {
-      "last": 718.78,
-      "as_of": "2026-11-24",
-      "1d": -0.49,
-      "1w": -1.86,
-      "1m": -6.09,
-      "3m": -6.17,
-      "6m": -4.22,
-      "ytd": 5.41,
-      "ma50": 758.64,
-      "ma200": 733.04,
-      "vs50": -5.25,
-      "vs200": -1.95,
-      "off_high": -7.74,
-      "off_low": 13.74,
+      "last": 728.32,
+      "as_of": "2026-11-27",
+      "1d": 1.62,
+      "1w": 1.74,
+      "1m": -5.7,
+      "3m": -5.33,
+      "6m": -3.72,
+      "ytd": 6.8,
+      "ma50": 757.2,
+      "ma200": 733.34,
+      "vs50": -3.81,
+      "vs200": -0.68,
+      "off_high": -6.52,
+      "off_low": 15.25,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "S&P 500",
@@ -28,537 +28,537 @@
       "rel_3m": 0.0
     },
     "QQQ": {
-      "last": 638.1,
-      "as_of": "2026-11-24",
-      "1d": -1.99,
-      "1w": -2.87,
-      "1m": -10.4,
-      "3m": -10.3,
-      "6m": -12.52,
-      "ytd": 3.87,
-      "ma50": 708.47,
-      "ma200": 683.39,
-      "vs50": -9.93,
-      "vs200": -6.63,
-      "off_high": -16.0,
-      "off_low": 14.3,
+      "last": 650.99,
+      "as_of": "2026-11-27",
+      "1d": 2.69,
+      "1w": 0.92,
+      "1m": -10.28,
+      "3m": -9.13,
+      "6m": -11.83,
+      "ytd": 5.97,
+      "ma50": 705.73,
+      "ma200": 683.69,
+      "vs50": -7.76,
+      "vs200": -4.78,
+      "off_high": -14.31,
+      "off_low": 16.61,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Nasdaq 100",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": -4.31,
-      "rel_3m": -4.13
+      "rel_1m": -4.58,
+      "rel_3m": -3.8
     },
     "IWM": {
-      "last": 267.14,
-      "as_of": "2026-11-24",
-      "1d": 0.53,
-      "1w": -0.71,
-      "1m": -3.56,
-      "3m": -10.63,
-      "6m": -8.0,
-      "ytd": 8.52,
-      "ma50": 277.46,
-      "ma200": 279.58,
-      "vs50": -3.72,
-      "vs200": -4.45,
-      "off_high": -12.44,
-      "off_low": 11.49,
+      "last": 273.79,
+      "as_of": "2026-11-27",
+      "1d": 1.83,
+      "1w": 3.62,
+      "1m": -2.67,
+      "3m": -7.43,
+      "6m": -5.73,
+      "ytd": 11.22,
+      "ma50": 276.93,
+      "ma200": 279.63,
+      "vs50": -1.13,
+      "vs200": -2.09,
+      "off_high": -10.26,
+      "off_low": 14.26,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Russell 2000 (small caps)",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": 2.53,
-      "rel_3m": -4.46
+      "rel_1m": 3.03,
+      "rel_3m": -2.1
     },
     "DIA": {
-      "last": 499.74,
-      "as_of": "2026-11-24",
-      "1d": 0.79,
-      "1w": -1.49,
-      "1m": -4.44,
-      "3m": -6.46,
-      "6m": -1.41,
-      "ytd": 3.99,
-      "ma50": 515.53,
-      "ma200": 507.6,
-      "vs50": -3.06,
-      "vs200": -1.55,
-      "off_high": -7.93,
-      "off_low": 10.71,
+      "last": 507.6,
+      "as_of": "2026-11-27",
+      "1d": 1.26,
+      "1w": 3.43,
+      "1m": -3.26,
+      "3m": -5.13,
+      "6m": -0.62,
+      "ytd": 5.62,
+      "ma50": 515.04,
+      "ma200": 507.63,
+      "vs50": -1.44,
+      "vs200": -0.01,
+      "off_high": -6.49,
+      "off_low": 12.45,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Dow 30",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 1.65,
-      "rel_3m": -0.29
+      "rel_1m": 2.44,
+      "rel_3m": 0.2
     },
     "RSP": {
-      "last": 213.96,
-      "as_of": "2026-11-24",
-      "1d": 0.54,
-      "1w": -0.83,
-      "1m": -1.53,
-      "3m": -3.67,
-      "6m": 3.12,
-      "ytd": 11.69,
-      "ma50": 214.75,
-      "ma200": 209.34,
-      "vs50": -0.37,
-      "vs200": 2.21,
-      "off_high": -4.2,
-      "off_low": 13.77,
+      "last": 218.38,
+      "as_of": "2026-11-27",
+      "1d": 1.22,
+      "1w": 3.19,
+      "1m": 0.44,
+      "3m": -1.05,
+      "6m": 4.57,
+      "ytd": 14.0,
+      "ma50": 214.93,
+      "ma200": 209.48,
+      "vs50": 1.61,
+      "vs200": 4.25,
+      "off_high": -2.22,
+      "off_low": 16.12,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "S&P 500 equal-weight",
-      "trend": "dip inside uptrend (below 50d, above 200d)",
-      "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 4.56,
-      "rel_3m": 2.5
+      "trend": "uptrend (above 50d and 200d)",
+      "drawdown": "near its high",
+      "rel_1m": 6.14,
+      "rel_3m": 4.28
     }
   },
   "sectors": {
     "XLK": {
-      "last": 157.09,
-      "as_of": "2026-11-24",
-      "1d": -3.26,
-      "1w": -3.78,
-      "1m": -15.69,
-      "3m": -14.08,
-      "6m": -14.82,
-      "ytd": 9.11,
-      "ma50": 183.44,
-      "ma200": 171.47,
-      "vs50": -14.37,
-      "vs200": -8.39,
-      "off_high": -22.23,
-      "off_low": 23.21,
+      "last": 160.15,
+      "as_of": "2026-11-27",
+      "1d": 2.8,
+      "1w": -0.34,
+      "1m": -16.15,
+      "3m": -13.75,
+      "6m": -16.16,
+      "ytd": 11.24,
+      "ma50": 182.32,
+      "ma200": 171.63,
+      "vs50": -12.16,
+      "vs200": -6.69,
+      "off_high": -20.72,
+      "off_low": 25.61,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Tech",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "bear-market territory (20%+ off high)",
-      "rel_1m": -9.6,
-      "rel_3m": -7.91
+      "rel_1m": -10.45,
+      "rel_3m": -8.42
     },
     "XLC": {
-      "last": 104.45,
-      "as_of": "2026-11-24",
-      "1d": 0.82,
-      "1w": -0.77,
-      "1m": 0.58,
-      "3m": -7.25,
-      "6m": -10.16,
-      "ytd": -11.27,
-      "ma50": 108.2,
-      "ma200": 111.89,
-      "vs50": -3.47,
-      "vs200": -6.65,
-      "off_high": -13.02,
-      "off_low": 4.55,
+      "last": 107.48,
+      "as_of": "2026-11-27",
+      "1d": 1.99,
+      "1w": 4.59,
+      "1m": 4.21,
+      "3m": -4.88,
+      "6m": -7.1,
+      "ytd": -8.7,
+      "ma50": 107.95,
+      "ma200": 111.79,
+      "vs50": -0.44,
+      "vs200": -3.85,
+      "off_high": -10.49,
+      "off_low": 7.59,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Communication",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": 6.67,
-      "rel_3m": -1.08
+      "rel_1m": 9.91,
+      "rel_3m": 0.45
     },
     "XLY": {
-      "last": 117.72,
-      "as_of": "2026-11-24",
-      "1d": 0.68,
-      "1w": 0.53,
-      "1m": 3.03,
-      "3m": 0.48,
-      "6m": -3.15,
-      "ytd": -1.42,
-      "ma50": 114.38,
-      "ma200": 115.34,
-      "vs50": 2.92,
-      "vs200": 2.06,
-      "off_high": -5.46,
-      "off_low": 11.41,
+      "last": 119.97,
+      "as_of": "2026-11-27",
+      "1d": 2.11,
+      "1w": 3.53,
+      "1m": 4.02,
+      "3m": 2.35,
+      "6m": -0.74,
+      "ytd": 0.47,
+      "ma50": 114.69,
+      "ma200": 115.35,
+      "vs50": 4.6,
+      "vs200": 4.01,
+      "off_high": -3.65,
+      "off_low": 13.54,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Consumer discretionary",
       "trend": "uptrend (above 50d and 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 9.12,
-      "rel_3m": 6.65
+      "rel_1m": 9.72,
+      "rel_3m": 7.68
     },
     "XLF": {
-      "last": 56.11,
-      "as_of": "2026-11-24",
-      "1d": 0.83,
-      "1w": -1.68,
-      "1m": 0.16,
-      "3m": -3.69,
-      "6m": 9.12,
-      "ytd": 2.45,
-      "ma50": 55.83,
-      "ma200": 54.03,
-      "vs50": 0.5,
-      "vs200": 3.84,
-      "off_high": -5.22,
-      "off_low": 17.36,
+      "last": 57.16,
+      "as_of": "2026-11-27",
+      "1d": 1.15,
+      "1w": 2.84,
+      "1m": 1.84,
+      "3m": -1.62,
+      "6m": 10.82,
+      "ytd": 4.36,
+      "ma50": 55.87,
+      "ma200": 54.07,
+      "vs50": 2.32,
+      "vs200": 5.71,
+      "off_high": -3.45,
+      "off_low": 19.56,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Financials",
       "trend": "uptrend (above 50d and 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 6.25,
-      "rel_3m": 2.48
+      "rel_1m": 7.54,
+      "rel_3m": 3.71
     },
     "XLI": {
-      "last": 161.61,
-      "as_of": "2026-11-24",
-      "1d": -0.53,
-      "1w": -1.91,
-      "1m": -3.2,
-      "3m": -10.39,
-      "6m": -7.28,
-      "ytd": 4.18,
-      "ma50": 167.63,
-      "ma200": 173.21,
-      "vs50": -3.59,
-      "vs200": -6.7,
-      "off_high": -13.35,
-      "off_low": 6.72,
+      "last": 165.56,
+      "as_of": "2026-11-27",
+      "1d": 1.6,
+      "1w": 2.6,
+      "1m": -1.74,
+      "3m": -6.54,
+      "6m": -4.37,
+      "ytd": 6.73,
+      "ma50": 167.45,
+      "ma200": 173.11,
+      "vs50": -1.13,
+      "vs200": -4.36,
+      "off_high": -11.23,
+      "off_low": 9.32,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Industrials",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": 2.89,
-      "rel_3m": -4.22
+      "rel_1m": 3.96,
+      "rel_3m": -1.21
     },
     "XLE": {
-      "last": 60.45,
-      "as_of": "2026-11-24",
-      "1d": 0.97,
-      "1w": -4.59,
-      "1m": -13.2,
-      "3m": -3.17,
-      "6m": 6.07,
-      "ytd": 35.2,
-      "ma50": 64.49,
-      "ma200": 59.8,
-      "vs50": -6.27,
-      "vs200": 1.09,
-      "off_high": -13.67,
-      "off_low": 37.98,
+      "last": 61.67,
+      "as_of": "2026-11-27",
+      "1d": 1.26,
+      "1w": 1.28,
+      "1m": -9.91,
+      "3m": -1.61,
+      "6m": 9.56,
+      "ytd": 37.93,
+      "ma50": 64.37,
+      "ma200": 59.87,
+      "vs50": -4.2,
+      "vs200": 3.0,
+      "off_high": -11.93,
+      "off_low": 40.77,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Energy",
       "trend": "dip inside uptrend (below 50d, above 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": -7.11,
-      "rel_3m": 3.0
+      "rel_1m": -4.21,
+      "rel_3m": 3.72
     },
     "XLB": {
-      "last": 50.17,
-      "as_of": "2026-11-24",
-      "1d": 0.54,
-      "1w": -1.32,
-      "1m": -2.36,
-      "3m": -6.52,
-      "6m": -1.97,
-      "ytd": 10.63,
-      "ma50": 50.76,
-      "ma200": 51.22,
-      "vs50": -1.17,
-      "vs200": -2.04,
-      "off_high": -6.92,
-      "off_low": 15.63,
+      "last": 52.15,
+      "as_of": "2026-11-27",
+      "1d": 1.84,
+      "1w": 5.52,
+      "1m": 0.56,
+      "3m": -1.94,
+      "6m": 1.96,
+      "ytd": 14.99,
+      "ma50": 50.81,
+      "ma200": 51.2,
+      "vs50": 2.64,
+      "vs200": 1.85,
+      "off_high": -3.25,
+      "off_low": 20.19,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Materials",
-      "trend": "downtrend (below 50d and 200d)",
+      "trend": "uptrend (above 50d and 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 3.73,
-      "rel_3m": -0.35
+      "rel_1m": 6.26,
+      "rel_3m": 3.39
     },
     "XLV": {
-      "last": 184.72,
-      "as_of": "2026-11-24",
-      "1d": 2.95,
-      "1w": -0.28,
-      "1m": 3.03,
-      "3m": 6.44,
-      "6m": 24.15,
-      "ytd": 19.33,
-      "ma50": 177.08,
-      "ma200": 161.12,
-      "vs50": 4.32,
-      "vs200": 14.65,
-      "off_high": -2.6,
-      "off_low": 29.32,
+      "last": 184.2,
+      "as_of": "2026-11-27",
+      "1d": 0.28,
+      "1w": 3.8,
+      "1m": 2.49,
+      "3m": 7.62,
+      "6m": 23.24,
+      "ytd": 18.99,
+      "ma50": 177.7,
+      "ma200": 161.4,
+      "vs50": 3.66,
+      "vs200": 14.12,
+      "off_high": -2.88,
+      "off_low": 28.96,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Health care",
       "trend": "uptrend (above 50d and 200d)",
       "drawdown": "near its high",
-      "rel_1m": 9.12,
-      "rel_3m": 12.61
+      "rel_1m": 8.19,
+      "rel_3m": 12.95
     },
     "XLP": {
-      "last": 91.88,
-      "as_of": "2026-11-24",
-      "1d": 1.66,
-      "1w": 0.46,
-      "1m": 4.46,
-      "3m": 6.5,
-      "6m": 8.63,
-      "ytd": 18.28,
-      "ma50": 86.68,
-      "ma200": 85.06,
-      "vs50": 6.0,
-      "vs200": 8.02,
-      "off_high": -0.78,
-      "off_low": 19.92,
+      "last": 92.68,
+      "as_of": "2026-11-27",
+      "1d": 0.41,
+      "1w": 3.14,
+      "1m": 6.73,
+      "3m": 8.46,
+      "6m": 11.78,
+      "ytd": 19.31,
+      "ma50": 87.04,
+      "ma200": 85.11,
+      "vs50": 6.48,
+      "vs200": 8.9,
+      "off_high": 0.0,
+      "off_low": 20.96,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Consumer staples",
       "trend": "uptrend (above 50d and 200d)",
       "drawdown": "near its high",
-      "rel_1m": 10.55,
-      "rel_3m": 12.67
+      "rel_1m": 12.43,
+      "rel_3m": 13.79
     },
     "XLU": {
-      "last": 43.4,
-      "as_of": "2026-11-24",
-      "1d": 0.18,
-      "1w": -0.05,
-      "1m": 2.0,
-      "3m": -0.25,
-      "6m": -3.85,
-      "ytd": 1.66,
-      "ma50": 42.01,
-      "ma200": 44.34,
-      "vs50": 3.3,
-      "vs200": -2.11,
-      "off_high": -9.07,
-      "off_low": 10.57,
+      "last": 43.73,
+      "as_of": "2026-11-27",
+      "1d": 0.28,
+      "1w": 1.67,
+      "1m": 2.92,
+      "3m": 2.34,
+      "6m": -1.55,
+      "ytd": 2.44,
+      "ma50": 42.1,
+      "ma200": 44.33,
+      "vs50": 3.87,
+      "vs200": -1.35,
+      "off_high": -8.38,
+      "off_low": 11.41,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Utilities",
       "trend": "bouncing (above 50d, below 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 8.09,
-      "rel_3m": 5.92
+      "rel_1m": 8.62,
+      "rel_3m": 7.67
     },
     "XLRE": {
-      "last": 43.46,
-      "as_of": "2026-11-24",
-      "1d": 1.31,
-      "1w": -0.3,
-      "1m": 1.54,
-      "3m": -3.61,
-      "6m": -2.62,
-      "ytd": 7.71,
-      "ma50": 42.58,
-      "ma200": 43.55,
-      "vs50": 2.07,
-      "vs200": -0.21,
-      "off_high": -5.54,
-      "off_low": 8.62,
+      "last": 44.14,
+      "as_of": "2026-11-27",
+      "1d": 0.64,
+      "1w": 2.94,
+      "1m": 4.77,
+      "3m": -0.76,
+      "6m": 0.34,
+      "ytd": 9.39,
+      "ma50": 42.62,
+      "ma200": 43.56,
+      "vs50": 3.56,
+      "vs200": 1.32,
+      "off_high": -4.06,
+      "off_low": 10.32,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Real estate",
-      "trend": "bouncing (above 50d, below 200d)",
+      "trend": "uptrend (above 50d and 200d)",
       "drawdown": "pullback (3-10% off high)",
-      "rel_1m": 7.63,
-      "rel_3m": 2.56
+      "rel_1m": 10.47,
+      "rel_3m": 4.57
     }
   },
   "extra": {
     "SMH": {
-      "last": 426.75,
-      "as_of": "2026-11-24",
-      "1d": -7.26,
-      "1w": -7.25,
-      "1m": -21.21,
-      "3m": -23.21,
-      "6m": -28.34,
-      "ytd": 18.5,
-      "ma50": 543.58,
-      "ma200": 525.56,
-      "vs50": -21.49,
-      "vs200": -18.8,
-      "off_high": -36.2,
-      "off_low": 25.8,
+      "last": 440.06,
+      "as_of": "2026-11-27",
+      "1d": 4.17,
+      "1w": -1.66,
+      "1m": -22.48,
+      "3m": -20.44,
+      "6m": -26.53,
+      "ytd": 22.19,
+      "ma50": 538.7,
+      "ma200": 525.78,
+      "vs50": -18.31,
+      "vs200": -16.3,
+      "off_high": -34.21,
+      "off_low": 29.72,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Semiconductors",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "bear-market territory (20%+ off high)",
-      "rel_1m": -15.12,
-      "rel_3m": -17.04
+      "rel_1m": -16.78,
+      "rel_3m": -15.11
     }
   },
   "intl": {
     "VXUS": {
-      "last": 77.94,
-      "as_of": "2026-11-24",
-      "1d": -0.4,
-      "1w": -2.71,
-      "1m": -5.68,
-      "3m": -11.25,
-      "6m": -9.21,
-      "ytd": 3.31,
-      "ma50": 83.37,
-      "ma200": 83.51,
-      "vs50": -6.51,
-      "vs200": -6.67,
-      "off_high": -11.84,
-      "off_low": 5.45,
+      "last": 79.52,
+      "as_of": "2026-11-27",
+      "1d": 1.92,
+      "1w": 2.04,
+      "1m": -5.05,
+      "3m": -9.14,
+      "6m": -7.6,
+      "ytd": 5.41,
+      "ma50": 83.08,
+      "ma200": 83.47,
+      "vs50": -4.29,
+      "vs200": -4.73,
+      "off_high": -10.06,
+      "off_low": 6.55,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "International (ex-US)",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": 0.41,
-      "rel_3m": -5.08
+      "rel_1m": 0.65,
+      "rel_3m": -3.81
     },
     "VWO": {
-      "last": 52.87,
-      "as_of": "2026-11-24",
-      "1d": -1.27,
-      "1w": -2.63,
-      "1m": -6.42,
-      "3m": -12.84,
-      "6m": -12.31,
-      "ytd": -1.66,
-      "ma50": 57.54,
-      "ma200": 58.17,
-      "vs50": -8.12,
-      "vs200": -9.11,
-      "off_high": -13.95,
-      "off_low": 4.44,
+      "last": 54.08,
+      "as_of": "2026-11-27",
+      "1d": 2.46,
+      "1w": 2.7,
+      "1m": -5.16,
+      "3m": -11.04,
+      "6m": -9.69,
+      "ytd": 0.6,
+      "ma50": 57.29,
+      "ma200": 58.12,
+      "vs50": -5.61,
+      "vs200": -6.96,
+      "off_high": -11.98,
+      "off_low": 6.84,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Emerging markets",
       "trend": "downtrend (below 50d and 200d)",
       "drawdown": "correction (10-20% off high)",
-      "rel_1m": -0.33,
-      "rel_3m": -6.67
+      "rel_1m": 0.54,
+      "rel_3m": -5.71
     }
   },
   "cross_asset": {
     "TLT": {
-      "last": 81.49,
-      "as_of": "2026-11-24",
-      "1d": -0.24,
-      "1w": 2.44,
-      "1m": -0.23,
-      "3m": -2.17,
-      "6m": -4.47,
-      "ytd": -6.51,
-      "ma50": 80.1,
-      "ma200": 84.07,
-      "vs50": 1.73,
-      "vs200": -3.06,
-      "off_high": -10.27,
-      "off_low": 5.68,
+      "last": 81.27,
+      "as_of": "2026-11-27",
+      "1d": -1.18,
+      "1w": 1.14,
+      "1m": 0.35,
+      "3m": -1.94,
+      "6m": -5.24,
+      "ytd": -6.76,
+      "ma50": 80.12,
+      "ma200": 84.0,
+      "vs50": 1.43,
+      "vs200": -3.25,
+      "off_high": -10.52,
+      "off_low": 5.39,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Long Treasuries (20y+)"
     },
     "GLD": {
-      "last": 325.45,
-      "as_of": "2026-11-24",
-      "1d": -2.27,
-      "1w": -7.67,
-      "1m": -11.52,
-      "3m": -22.75,
-      "6m": -20.33,
-      "ytd": -17.88,
-      "ma50": 372.33,
-      "ma200": 404.51,
-      "vs50": -12.59,
-      "vs200": -19.54,
-      "off_high": -34.37,
-      "off_low": 0.8,
+      "last": 334.4,
+      "as_of": "2026-11-27",
+      "1d": 2.12,
+      "1w": -0.23,
+      "1m": -10.47,
+      "3m": -18.22,
+      "6m": -19.83,
+      "ytd": -15.62,
+      "ma50": 369.76,
+      "ma200": 403.17,
+      "vs50": -9.56,
+      "vs200": -17.06,
+      "off_high": -32.57,
+      "off_low": 3.57,
       "ma50_above_ma200": false,
       "short_history": false,
       "name": "Gold"
     },
     "UUP": {
-      "last": 29.63,
-      "as_of": "2026-11-24",
-      "1d": -0.5,
+      "last": 29.72,
+      "as_of": "2026-11-27",
+      "1d": 0.41,
       "1w": 0.3,
-      "1m": 2.14,
-      "3m": 5.75,
-      "6m": 6.77,
-      "ytd": 9.62,
-      "ma50": 29.02,
-      "ma200": 28.13,
-      "vs50": 2.11,
-      "vs200": 5.35,
-      "off_high": -0.5,
-      "off_low": 11.94,
+      "1m": 2.27,
+      "3m": 5.46,
+      "6m": 7.45,
+      "ytd": 9.95,
+      "ma50": 29.07,
+      "ma200": 28.15,
+      "vs50": 2.24,
+      "vs200": 5.56,
+      "off_high": -0.2,
+      "off_low": 12.28,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "US dollar"
     },
     "USO": {
-      "last": 135.43,
-      "as_of": "2026-11-24",
-      "1d": 1.55,
-      "1w": -3.43,
-      "1m": -18.53,
-      "3m": 6.34,
-      "6m": 3.36,
-      "ytd": 95.82,
-      "ma50": 150.67,
-      "ma200": 129.76,
-      "vs50": -10.12,
-      "vs200": 4.37,
-      "off_high": -20.11,
-      "off_low": 104.67,
+      "last": 137.77,
+      "as_of": "2026-11-27",
+      "1d": -1.52,
+      "1w": -0.23,
+      "1m": -17.29,
+      "3m": 6.22,
+      "6m": 6.72,
+      "ytd": 99.2,
+      "ma50": 150.0,
+      "ma200": 130.37,
+      "vs50": -8.15,
+      "vs200": 5.68,
+      "off_high": -18.73,
+      "off_low": 108.21,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "Oil (WTI crude fund)"
     },
     "^VIX": {
-      "last": 26.36,
-      "as_of": "2026-11-24",
-      "1d": -0.98,
-      "1w": 3.53,
-      "1m": 43.34,
-      "3m": 81.67,
-      "6m": 67.47,
-      "ytd": 76.32,
-      "ma50": 18.81,
-      "ma200": 18.75,
-      "vs50": 40.15,
-      "vs200": 40.61,
-      "off_high": -26.55,
-      "off_low": 95.69,
+      "last": 23.81,
+      "as_of": "2026-11-27",
+      "1d": -11.16,
+      "1w": -33.66,
+      "1m": 38.43,
+      "3m": 45.72,
+      "6m": 50.98,
+      "ytd": 59.26,
+      "ma50": 19.43,
+      "ma200": 18.83,
+      "vs50": 22.56,
+      "vs200": 26.43,
+      "off_high": -33.66,
+      "off_low": 76.76,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "VIX (fear gauge)"
     },
     "^TNX": {
-      "last": 4.9,
-      "as_of": "2026-11-24",
-      "1d": -0.28,
-      "1w": -3.9,
-      "1m": -1.64,
-      "3m": 5.15,
-      "6m": 9.44,
-      "ytd": 17.8,
+      "last": 4.94,
+      "as_of": "2026-11-27",
+      "1d": 1.82,
+      "1w": -2.3,
+      "1m": -2.16,
+      "3m": 4.58,
+      "6m": 10.85,
+      "ytd": 18.57,
       "ma50": 5.07,
-      "ma200": 4.61,
-      "vs50": -3.35,
-      "vs200": 6.38,
-      "off_high": -7.66,
-      "off_low": 23.78,
+      "ma200": 4.62,
+      "vs50": -2.66,
+      "vs200": 6.9,
+      "off_high": -7.06,
+      "off_low": 24.58,
       "ma50_above_ma200": true,
       "short_history": false,
       "name": "10-year yield (%)"
@@ -569,8 +569,8 @@
     "XLV",
     "XLY",
     "XLU",
-    "XLE",
     "XLRE",
+    "XLE",
     "XLF",
     "XLB",
     "XLC",
@@ -579,695 +579,695 @@
   ],
   "breadth": {
     "sectors": 11,
-    "above_50d": 6,
-    "above_200d": 5
+    "above_50d": 7,
+    "above_200d": 7
   },
   "ratios": [
     {
       "pair": "XLY/XLP",
       "label": "Discretionary vs staples",
       "rising_means": "risk on",
-      "1m": -1.37,
-      "3m": -5.66
+      "1m": -2.53,
+      "3m": -5.63
     },
     {
       "pair": "IWM/SPY",
       "label": "Small vs large caps",
       "rising_means": "risk on / broadening",
-      "1m": 2.7,
-      "3m": -4.75
+      "1m": 3.21,
+      "3m": -2.21
     },
     {
       "pair": "RSP/SPY",
       "label": "Equal vs cap weight",
       "rising_means": "broadening (average stock beating the giants)",
-      "1m": 4.85,
-      "3m": 2.67
+      "1m": 6.5,
+      "3m": 4.53
     },
     {
       "pair": "SMH/SPY",
       "label": "Semis vs S&P 500",
       "rising_means": "risk on (growth leading)",
-      "1m": -16.1,
-      "3m": -18.16
+      "1m": -17.8,
+      "3m": -15.96
     },
     {
       "pair": "SPY/TLT",
       "label": "Stocks vs long bonds",
       "rising_means": "risk on",
-      "1m": -5.87,
-      "3m": -4.09
+      "1m": -6.02,
+      "3m": -3.46
     },
     {
       "pair": "XLV/SPY",
       "label": "Health care vs S&P 500",
       "rising_means": "defensive",
-      "1m": 9.71,
-      "3m": 13.45
+      "1m": 8.68,
+      "3m": 13.68
     }
   ],
   "flows": {
     "XLK": {
-      "x": 90.48,
-      "y": 99.06,
+      "x": 91.44,
+      "y": 99.05,
       "quadrant": "lagging",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 99.7,
-          "y": 102.12
+          "date": "2026-10-29",
+          "x": 99.25,
+          "y": 102.64
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 94.76,
-          "y": 95.06
+          "date": "2026-11-05",
+          "x": 89.89,
+          "y": 90.64
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 91.79,
-          "y": 97.03
+          "date": "2026-11-12",
+          "x": 93.7,
+          "y": 103.81
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 91.43,
-          "y": 99.64
+          "date": "2026-11-19",
+          "x": 92.39,
+          "y": 98.69
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 90.48,
-          "y": 99.06
+          "date": "2026-11-27",
+          "x": 91.44,
+          "y": 99.05
         }
       ],
-      "rel_1w": -1.91,
-      "avg_week_before": -0.44,
-      "speed": "moderate",
+      "rel_1w": -2.08,
+      "avg_week_before": -0.46,
+      "speed": "fast",
       "direction": "out of",
       "change": "speeding up",
-      "map_move_1w": 1.11,
-      "volume_ratio": 1.71,
+      "map_move_1w": 1.02,
+      "volume_ratio": 1.55,
       "volume": "heavy",
       "name": "Tech"
     },
     "XLC": {
-      "x": 101.88,
-      "y": 101.4,
+      "x": 103.5,
+      "y": 103.08,
       "quadrant": "leading",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 92.82,
-          "y": 94.41
+          "date": "2026-10-29",
+          "x": 91.03,
+          "y": 94.38
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 93.54,
-          "y": 100.72
+          "date": "2026-11-05",
+          "x": 99.23,
+          "y": 108.2
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 100.28,
-          "y": 106.74
+          "date": "2026-11-12",
+          "x": 99.25,
+          "y": 100.02
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 100.47,
-          "y": 100.19
+          "date": "2026-11-19",
+          "x": 100.42,
+          "y": 101.17
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 101.88,
-          "y": 101.4
+          "date": "2026-11-27",
+          "x": 103.5,
+          "y": 103.08
         }
       ],
-      "rel_1w": 1.1,
-      "avg_week_before": -0.19,
-      "speed": "moderate",
+      "rel_1w": 2.85,
+      "avg_week_before": -0.18,
+      "speed": "fast",
       "direction": "into",
       "change": "reversing",
-      "map_move_1w": 1.86,
-      "volume_ratio": 1.09,
+      "map_move_1w": 3.62,
+      "volume_ratio": 0.92,
       "volume": "normal",
       "name": "Communication"
     },
     "XLY": {
-      "x": 108.53,
-      "y": 101.51,
+      "x": 108.63,
+      "y": 100.7,
       "quadrant": "leading",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 101.58,
-          "y": 100.08
+          "date": "2026-10-29",
+          "x": 102.36,
+          "y": 100.51
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 105.36,
-          "y": 103.78
+          "date": "2026-11-05",
+          "x": 108.53,
+          "y": 106.17
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 108.75,
-          "y": 103.39
+          "date": "2026-11-12",
+          "x": 106.93,
+          "y": 98.41
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 107.02,
-          "y": 98.27
+          "date": "2026-11-19",
+          "x": 107.93,
+          "y": 100.99
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 108.53,
-          "y": 101.51
+          "date": "2026-11-27",
+          "x": 108.63,
+          "y": 100.7
         }
       ],
-      "rel_1w": 2.39,
-      "avg_week_before": 0.25,
-      "speed": "fast",
+      "rel_1w": 1.79,
+      "avg_week_before": 0.46,
+      "speed": "moderate",
       "direction": "into",
       "change": "speeding up",
-      "map_move_1w": 3.57,
-      "volume_ratio": 1.26,
+      "map_move_1w": 0.76,
+      "volume_ratio": 1.14,
       "volume": "normal",
       "name": "Consumer discretionary"
     },
     "XLF": {
-      "x": 105.99,
-      "y": 99.78,
-      "quadrant": "weakening",
+      "x": 106.27,
+      "y": 100.59,
+      "quadrant": "leading",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 99.5,
-          "y": 100.43
+          "date": "2026-10-29",
+          "x": 101.52,
+          "y": 100.04
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 103.96,
-          "y": 104.46
+          "date": "2026-11-05",
+          "x": 107.47,
+          "y": 105.95
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 106.29,
-          "y": 102.33
+          "date": "2026-11-12",
+          "x": 105.03,
+          "y": 97.56
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 106.2,
-          "y": 99.91
+          "date": "2026-11-19",
+          "x": 105.68,
+          "y": 100.65
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 105.99,
-          "y": 99.78
+          "date": "2026-11-27",
+          "x": 106.27,
+          "y": 100.59
         }
       ],
-      "rel_1w": 0.18,
-      "avg_week_before": 0.17,
-      "speed": "slow",
+      "rel_1w": 1.1,
+      "avg_week_before": 0.16,
+      "speed": "moderate",
       "direction": "into",
-      "change": "steady",
-      "map_move_1w": 0.25,
-      "volume_ratio": 1.42,
-      "volume": "heavy",
+      "change": "speeding up",
+      "map_move_1w": 0.59,
+      "volume_ratio": 1.26,
+      "volume": "normal",
       "name": "Financials"
     },
     "XLI": {
-      "x": 101.73,
-      "y": 99.91,
-      "quadrant": "weakening",
+      "x": 102.76,
+      "y": 100.74,
+      "quadrant": "leading",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 97.65,
-          "y": 101.55
+          "date": "2026-10-29",
+          "x": 99.3,
+          "y": 102.2
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 102.27,
-          "y": 104.62
+          "date": "2026-11-05",
+          "x": 100.04,
+          "y": 100.75
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 101.73,
-          "y": 99.47
+          "date": "2026-11-12",
+          "x": 101.23,
+          "y": 101.18
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 101.82,
-          "y": 100.08
+          "date": "2026-11-19",
+          "x": 102.03,
+          "y": 100.8
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 101.73,
-          "y": 99.91
+          "date": "2026-11-27",
+          "x": 102.76,
+          "y": 100.74
         }
       ],
-      "rel_1w": -0.04,
-      "avg_week_before": -0.32,
-      "speed": "slow",
-      "direction": "out of",
-      "change": "slowing",
-      "map_move_1w": 0.19,
-      "volume_ratio": 1.2,
+      "rel_1w": 0.86,
+      "avg_week_before": -0.33,
+      "speed": "moderate",
+      "direction": "into",
+      "change": "reversing",
+      "map_move_1w": 0.73,
+      "volume_ratio": 1.17,
       "volume": "normal",
       "name": "Industrials"
     },
     "XLE": {
-      "x": 98.92,
-      "y": 97.28,
-      "quadrant": "lagging",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 105.28,
-          "y": 99.02
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 104.18,
-          "y": 98.9
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 97.59,
-          "y": 93.41
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 101.63,
-          "y": 104.04
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 98.92,
-          "y": 97.28
-        }
-      ],
-      "rel_1w": -2.73,
-      "avg_week_before": 0.37,
-      "speed": "fast",
-      "direction": "out of",
-      "change": "reversing",
-      "map_move_1w": 7.28,
-      "volume_ratio": 1.06,
-      "volume": "normal",
-      "name": "Energy"
-    },
-    "XLB": {
-      "x": 104.24,
-      "y": 100.18,
-      "quadrant": "leading",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 101.27,
-          "y": 101.11
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 104.89,
-          "y": 103.62
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 105.83,
-          "y": 100.94
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 104.06,
-          "y": 98.23
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 104.24,
-          "y": 100.18
-        }
-      ],
-      "rel_1w": 0.55,
-      "avg_week_before": -0.09,
-      "speed": "slow",
-      "direction": "into",
-      "change": "new move",
-      "map_move_1w": 1.96,
-      "volume_ratio": 1.08,
-      "volume": "normal",
-      "name": "Materials"
-    },
-    "XLV": {
-      "x": 109.98,
-      "y": 100.22,
-      "quadrant": "leading",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 104.12,
-          "y": 98.72
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 108.4,
-          "y": 104.27
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 110.63,
-          "y": 102.24
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 109.76,
-          "y": 99.13
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 109.98,
-          "y": 100.22
-        }
-      ],
-      "rel_1w": 1.58,
-      "avg_week_before": 0.84,
-      "speed": "moderate",
-      "direction": "into",
-      "change": "speeding up",
-      "map_move_1w": 1.11,
-      "volume_ratio": 1.62,
-      "volume": "heavy",
-      "name": "Health care"
-    },
-    "XLP": {
-      "x": 111.73,
-      "y": 100.93,
-      "quadrant": "leading",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 102.88,
-          "y": 98.76
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 106.73,
-          "y": 103.84
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 108.86,
-          "y": 102.13
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 110.8,
-          "y": 101.94
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 111.73,
-          "y": 100.93
-        }
-      ],
-      "rel_1w": 2.32,
-      "avg_week_before": 0.72,
-      "speed": "fast",
-      "direction": "into",
-      "change": "speeding up",
-      "map_move_1w": 1.37,
-      "volume_ratio": 1.69,
-      "volume": "heavy",
-      "name": "Consumer staples"
-    },
-    "XLU": {
-      "x": 108.91,
-      "y": 101.03,
-      "quadrant": "leading",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 102.21,
-          "y": 102.47
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 105.68,
-          "y": 103.47
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 106.62,
-          "y": 100.95
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 107.89,
-          "y": 101.26
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 108.91,
-          "y": 101.03
-        }
-      ],
-      "rel_1w": 1.82,
-      "avg_week_before": 0.38,
-      "speed": "moderate",
-      "direction": "into",
-      "change": "speeding up",
-      "map_move_1w": 1.05,
-      "volume_ratio": 0.99,
-      "volume": "normal",
-      "name": "Utilities"
-    },
-    "XLRE": {
-      "x": 107.63,
-      "y": 101.05,
-      "quadrant": "leading",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 98.92,
-          "y": 100.49
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 104.25,
-          "y": 105.32
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 106.8,
-          "y": 102.55
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 106.58,
-          "y": 99.78
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 107.63,
-          "y": 101.05
-        }
-      ],
-      "rel_1w": 1.57,
-      "avg_week_before": 0.02,
-      "speed": "moderate",
-      "direction": "into",
-      "change": "new move",
-      "map_move_1w": 1.65,
-      "volume_ratio": 1.18,
-      "volume": "normal",
-      "name": "Real estate"
-    },
-    "SMH": {
-      "x": 83.01,
-      "y": 96.63,
-      "quadrant": "lagging",
-      "tail": [
-        {
-          "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 97.05,
-          "y": 102.58
-        },
-        {
-          "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 92.36,
-          "y": 95.31
-        },
-        {
-          "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 87.7,
-          "y": 95.35
-        },
-        {
-          "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 86.39,
-          "y": 98.68
-        },
-        {
-          "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 83.01,
-          "y": 96.63
-        }
-      ],
-      "rel_1w": -5.38,
-      "avg_week_before": -0.98,
-      "speed": "fast",
-      "direction": "out of",
-      "change": "speeding up",
-      "map_move_1w": 3.95,
-      "volume_ratio": 1.23,
-      "volume": "normal",
-      "name": "Semiconductors"
-    },
-    "VXUS": {
-      "x": 98.68,
+      "x": 99.59,
       "y": 99.6,
       "quadrant": "lagging",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 96.84,
-          "y": 99.83
+          "date": "2026-10-29",
+          "x": 105.78,
+          "y": 99.92
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 97.97,
-          "y": 101.13
+          "date": "2026-11-05",
+          "x": 98.99,
+          "y": 93.21
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 99.42,
-          "y": 101.44
+          "date": "2026-11-12",
+          "x": 100.0,
+          "y": 101.01
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 99.08,
-          "y": 99.66
+          "date": "2026-11-19",
+          "x": 99.99,
+          "y": 99.99
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 98.68,
+          "date": "2026-11-27",
+          "x": 99.59,
           "y": 99.6
         }
       ],
-      "rel_1w": -0.84,
-      "avg_week_before": -0.34,
-      "speed": "moderate",
+      "rel_1w": -0.46,
+      "avg_week_before": 0.34,
+      "speed": "slow",
       "direction": "out of",
-      "change": "speeding up",
-      "map_move_1w": 0.4,
-      "volume_ratio": 1.57,
-      "volume": "heavy",
-      "name": "International (ex-US)"
+      "change": "reversing",
+      "map_move_1w": 0.56,
+      "volume_ratio": 0.89,
+      "volume": "normal",
+      "name": "Energy"
     },
-    "VWO": {
-      "x": 97.01,
-      "y": 99.9,
+    "XLB": {
+      "x": 106.63,
+      "y": 103.25,
+      "quadrant": "leading",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 102.79,
+          "y": 100.96
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 107.36,
+          "y": 104.57
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 103.77,
+          "y": 96.41
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 103.38,
+          "y": 99.61
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 106.63,
+          "y": 103.25
+        }
+      ],
+      "rel_1w": 3.78,
+      "avg_week_before": -0.11,
+      "speed": "fast",
+      "direction": "into",
+      "change": "reversing",
+      "map_move_1w": 4.88,
+      "volume_ratio": 1.1,
+      "volume": "normal",
+      "name": "Materials"
+    },
+    "XLV": {
+      "x": 107.63,
+      "y": 100.59,
+      "quadrant": "leading",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 106.78,
+          "y": 100.11
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 111.65,
+          "y": 104.88
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 108.54,
+          "y": 96.89
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 107.04,
+          "y": 98.5
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 107.63,
+          "y": 100.59
+        }
+      ],
+      "rel_1w": 2.06,
+      "avg_week_before": 0.73,
+      "speed": "fast",
+      "direction": "into",
+      "change": "speeding up",
+      "map_move_1w": 2.17,
+      "volume_ratio": 1.27,
+      "volume": "normal",
+      "name": "Health care"
+    },
+    "XLP": {
+      "x": 110.53,
+      "y": 99.78,
+      "quadrant": "weakening",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 104.08,
+          "y": 96.8
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 112.29,
+          "y": 108.21
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 107.53,
+          "y": 95.24
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 110.75,
+          "y": 103.22
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 110.53,
+          "y": 99.78
+        }
+      ],
+      "rel_1w": 1.4,
+      "avg_week_before": 0.89,
+      "speed": "moderate",
+      "direction": "into",
+      "change": "speeding up",
+      "map_move_1w": 3.45,
+      "volume_ratio": 1.44,
+      "volume": "heavy",
+      "name": "Consumer staples"
+    },
+    "XLU": {
+      "x": 107.86,
+      "y": 98.81,
+      "quadrant": "weakening",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 103.07,
+          "y": 100.19
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 108.35,
+          "y": 105.28
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 105.65,
+          "y": 97.3
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 109.05,
+          "y": 103.4
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 107.86,
+          "y": 98.81
+        }
+      ],
+      "rel_1w": -0.07,
+      "avg_week_before": 0.45,
+      "speed": "slow",
+      "direction": "out of",
+      "change": "reversing",
+      "map_move_1w": 4.74,
+      "volume_ratio": 0.88,
+      "volume": "normal",
+      "name": "Utilities"
+    },
+    "XLRE": {
+      "x": 107.54,
+      "y": 100.5,
+      "quadrant": "leading",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 100.63,
+          "y": 101.04
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 108.78,
+          "y": 108.16
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 105.17,
+          "y": 96.39
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 107.04,
+          "y": 101.87
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 107.54,
+          "y": 100.5
+        }
+      ],
+      "rel_1w": 1.2,
+      "avg_week_before": 0.14,
+      "speed": "moderate",
+      "direction": "into",
+      "change": "speeding up",
+      "map_move_1w": 1.46,
+      "volume_ratio": 1.1,
+      "volume": "normal",
+      "name": "Real estate"
+    },
+    "SMH": {
+      "x": 85.11,
+      "y": 98.58,
       "quadrant": "lagging",
       "tail": [
         {
           "weeks_ago": 4,
-          "date": "2026-10-27",
-          "x": 94.96,
-          "y": 97.98
+          "date": "2026-10-29",
+          "x": 97.75,
+          "y": 106.43
         },
         {
           "weeks_ago": 3,
-          "date": "2026-11-03",
-          "x": 94.92,
-          "y": 99.97
+          "date": "2026-11-05",
+          "x": 82.48,
+          "y": 84.73
         },
         {
           "weeks_ago": 2,
-          "date": "2026-11-10",
-          "x": 98.03,
-          "y": 103.11
+          "date": "2026-11-12",
+          "x": 90.38,
+          "y": 107.9
         },
         {
           "weeks_ago": 1,
-          "date": "2026-11-17",
-          "x": 97.11,
-          "y": 99.08
+          "date": "2026-11-19",
+          "x": 86.53,
+          "y": 96.15
         },
         {
           "weeks_ago": 0,
-          "date": "2026-11-24",
-          "x": 97.01,
-          "y": 99.9
+          "date": "2026-11-27",
+          "x": 85.11,
+          "y": 98.58
         }
       ],
-      "rel_1w": -0.77,
-      "avg_week_before": -0.45,
-      "speed": "moderate",
+      "rel_1w": -3.4,
+      "avg_week_before": -1.08,
+      "speed": "fast",
       "direction": "out of",
       "change": "speeding up",
-      "map_move_1w": 0.83,
-      "volume_ratio": 1.84,
+      "map_move_1w": 2.81,
+      "volume_ratio": 1.28,
+      "volume": "normal",
+      "name": "Semiconductors"
+    },
+    "VXUS": {
+      "x": 99.51,
+      "y": 100.71,
+      "quadrant": "improving",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 97.43,
+          "y": 100.79
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 99.23,
+          "y": 101.8
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 98.63,
+          "y": 99.4
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 98.81,
+          "y": 100.18
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 99.51,
+          "y": 100.71
+        }
+      ],
+      "rel_1w": 0.3,
+      "avg_week_before": -0.39,
+      "speed": "slow",
+      "direction": "into",
+      "change": "reversing",
+      "map_move_1w": 0.88,
+      "volume_ratio": 1.39,
+      "volume": "heavy",
+      "name": "International (ex-US)"
+    },
+    "VWO": {
+      "x": 98.17,
+      "y": 101.52,
+      "quadrant": "improving",
+      "tail": [
+        {
+          "weeks_ago": 4,
+          "date": "2026-10-29",
+          "x": 94.81,
+          "y": 99.38
+        },
+        {
+          "weeks_ago": 3,
+          "date": "2026-11-05",
+          "x": 96.02,
+          "y": 101.2
+        },
+        {
+          "weeks_ago": 2,
+          "date": "2026-11-12",
+          "x": 97.23,
+          "y": 101.21
+        },
+        {
+          "weeks_ago": 1,
+          "date": "2026-11-19",
+          "x": 96.65,
+          "y": 99.42
+        },
+        {
+          "weeks_ago": 0,
+          "date": "2026-11-27",
+          "x": 98.17,
+          "y": 101.52
+        }
+      ],
+      "rel_1w": 0.96,
+      "avg_week_before": -0.55,
+      "speed": "moderate",
+      "direction": "into",
+      "change": "reversing",
+      "map_move_1w": 2.59,
+      "volume_ratio": 1.74,
       "volume": "heavy",
       "name": "Emerging markets"
     }
@@ -1277,7 +1277,7 @@
       "sym": "XLK",
       "name": "Tech",
       "flag": "Correction, still falling behind",
-      "shows": "22% below its 1-year high and still losing ground to the S&P 500.",
+      "shows": "21% below its 1-year high and still losing ground to the S&P 500.",
       "why_look": "Worth re-checking the reasons if you already own it or plan to.",
       "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
     },
@@ -1285,7 +1285,7 @@
       "sym": "XLK",
       "name": "Tech",
       "flag": "Left out of the move",
-      "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (-1.9 pts).",
+      "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (-2.1 pts).",
       "why_look": "Shows where money is not going right now; useful to know before adding exposure here.",
       "risk": "Cyclical sectors can turn quickly if the mood changes."
     },
@@ -1293,7 +1293,7 @@
       "sym": "XLK",
       "name": "Tech",
       "flag": "Heavy trading",
-      "shows": "Dollar volume this week was 1.7x its 50-day average, while money moved out of it.",
+      "shows": "Dollar volume this week was 1.6x its 50-day average, while money moved out of it.",
       "why_look": "Heavy volume means big players are active; check the news for why.",
       "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
     },
@@ -1301,87 +1301,71 @@
       "sym": "XLY",
       "name": "Consumer discretionary",
       "flag": "Strong and still gaining",
-      "shows": "Ahead of the S&P 500 over 3 months (+6.7 pts) and money moved in quickly this week.",
+      "shows": "Ahead of the S&P 500 over 3 months (+7.7 pts) and money moved in at a moderate pace this week.",
       "why_look": "Momentum: money is still arriving.",
       "risk": "Arriving late to a strong move risks buying near a peak."
     },
     {
       "sym": "XLF",
       "name": "Financials",
-      "flag": "Left out of the move",
-      "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (+0.2 pts).",
-      "why_look": "Shows where money is not going right now; useful to know before adding exposure here.",
-      "risk": "Cyclical sectors can turn quickly if the mood changes."
+      "flag": "Strong and still gaining",
+      "shows": "Ahead of the S&P 500 over 3 months (+3.7 pts) and money moved in at a moderate pace this week.",
+      "why_look": "Momentum: money is still arriving.",
+      "risk": "Arriving late to a strong move risks buying near a peak."
     },
     {
-      "sym": "XLF",
-      "name": "Financials",
+      "sym": "XLE",
+      "name": "Energy",
+      "flag": "Correction, still falling behind",
+      "shows": "12% below its 1-year high and still losing ground to the S&P 500.",
+      "why_look": "Worth re-checking the reasons if you already own it or plan to.",
+      "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
+    },
+    {
+      "sym": "XLB",
+      "name": "Materials",
+      "flag": "Strong and still gaining",
+      "shows": "Ahead of the S&P 500 over 3 months (+3.4 pts) and money moved in quickly this week.",
+      "why_look": "Momentum: money is still arriving.",
+      "risk": "Arriving late to a strong move risks buying near a peak."
+    },
+    {
+      "sym": "XLV",
+      "name": "Health care",
+      "flag": "Strong and still gaining",
+      "shows": "Ahead of the S&P 500 over 3 months (+12.9 pts) and money moved in quickly this week.",
+      "why_look": "Momentum: money is still arriving.",
+      "risk": "Arriving late to a strong move risks buying near a peak."
+    },
+    {
+      "sym": "XLP",
+      "name": "Consumer staples",
+      "flag": "Leader losing speed",
+      "shows": "Beat the S&P 500 by 13.8 pts over 3 months, but that lead stopped growing this week.",
+      "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
+      "risk": "Leaders often pause and then resume; one week is not a trend."
+    },
+    {
+      "sym": "XLP",
+      "name": "Consumer staples",
       "flag": "Heavy trading",
       "shows": "Dollar volume this week was 1.4x its 50-day average, while money moved into it.",
       "why_look": "Heavy volume means big players are active; check the news for why.",
       "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
     },
     {
-      "sym": "XLI",
-      "name": "Industrials",
-      "flag": "Left out of the move",
-      "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (-0.0 pts).",
-      "why_look": "Shows where money is not going right now; useful to know before adding exposure here.",
-      "risk": "Cyclical sectors can turn quickly if the mood changes."
-    },
-    {
-      "sym": "XLE",
-      "name": "Energy",
-      "flag": "Correction, still falling behind",
-      "shows": "14% below its 1-year high and still losing ground to the S&P 500.",
-      "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-      "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
-    },
-    {
-      "sym": "XLV",
-      "name": "Health care",
-      "flag": "Strong and still gaining",
-      "shows": "Ahead of the S&P 500 over 3 months (+12.6 pts) and money moved in at a moderate pace this week.",
-      "why_look": "Momentum: money is still arriving.",
-      "risk": "Arriving late to a strong move risks buying near a peak."
-    },
-    {
-      "sym": "XLV",
-      "name": "Health care",
-      "flag": "Heavy trading",
-      "shows": "Dollar volume this week was 1.6x its 50-day average, while money moved into it.",
-      "why_look": "Heavy volume means big players are active; check the news for why.",
-      "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
-    },
-    {
-      "sym": "XLP",
-      "name": "Consumer staples",
-      "flag": "Strong and still gaining",
-      "shows": "Ahead of the S&P 500 over 3 months (+12.7 pts) and money moved in quickly this week.",
-      "why_look": "Momentum: money is still arriving.",
-      "risk": "Arriving late to a strong move risks buying near a peak."
-    },
-    {
-      "sym": "XLP",
-      "name": "Consumer staples",
-      "flag": "Heavy trading",
-      "shows": "Dollar volume this week was 1.7x its 50-day average, while money moved into it.",
-      "why_look": "Heavy volume means big players are active; check the news for why.",
-      "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
-    },
-    {
       "sym": "XLU",
       "name": "Utilities",
-      "flag": "Strong and still gaining",
-      "shows": "Ahead of the S&P 500 over 3 months (+5.9 pts) and money moved in at a moderate pace this week.",
-      "why_look": "Momentum: money is still arriving.",
-      "risk": "Arriving late to a strong move risks buying near a peak."
+      "flag": "Leader losing speed",
+      "shows": "Beat the S&P 500 by 7.7 pts over 3 months, but that lead stopped growing this week.",
+      "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
+      "risk": "Leaders often pause and then resume; one week is not a trend."
     },
     {
       "sym": "XLRE",
       "name": "Real estate",
       "flag": "Strong and still gaining",
-      "shows": "Ahead of the S&P 500 over 3 months (+2.6 pts) and money moved in at a moderate pace this week.",
+      "shows": "Ahead of the S&P 500 over 3 months (+4.6 pts) and money moved in at a moderate pace this week.",
       "why_look": "Momentum: money is still arriving.",
       "risk": "Arriving late to a strong move risks buying near a peak."
     },
@@ -1389,39 +1373,39 @@
       "sym": "SMH",
       "name": "Semiconductors",
       "flag": "Correction, still falling behind",
-      "shows": "36% below its 1-year high and still losing ground to the S&P 500.",
+      "shows": "34% below its 1-year high and still losing ground to the S&P 500.",
       "why_look": "Worth re-checking the reasons if you already own it or plan to.",
       "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
     },
     {
       "sym": "VXUS",
       "name": "International (ex-US)",
-      "flag": "Correction, still falling behind",
-      "shows": "12% below its 1-year high and still losing ground to the S&P 500.",
-      "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-      "risk": "Buying a falling region early is a common way to lose money; nothing here says it has bottomed."
+      "flag": "Beaten down, starting to turn",
+      "shows": "10% below its 1-year high, but gaining on the S&P 500 this week (+0.3 pts).",
+      "why_look": "Some investors research areas that fell hard once they start to recover.",
+      "risk": "A one-week bounce often fails; the longer downtrend is still in place."
     },
     {
       "sym": "VXUS",
       "name": "International (ex-US)",
       "flag": "Heavy trading",
-      "shows": "Dollar volume this week was 1.6x its 50-day average, while money moved out of it.",
+      "shows": "Dollar volume this week was 1.4x its 50-day average, while money moved into it.",
       "why_look": "Heavy volume means big players are active; check the news for why.",
       "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
     },
     {
       "sym": "VWO",
       "name": "Emerging markets",
-      "flag": "Correction, still falling behind",
-      "shows": "14% below its 1-year high and still losing ground to the S&P 500.",
-      "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-      "risk": "Buying a falling region early is a common way to lose money; nothing here says it has bottomed."
+      "flag": "Beaten down, starting to turn",
+      "shows": "12% below its 1-year high, but gaining on the S&P 500 this week (+1.0 pts).",
+      "why_look": "Some investors research areas that fell hard once they start to recover.",
+      "risk": "A one-week bounce often fails; the longer downtrend is still in place."
     },
     {
       "sym": "VWO",
       "name": "Emerging markets",
       "flag": "Heavy trading",
-      "shows": "Dollar volume this week was 1.8x its 50-day average, while money moved out of it.",
+      "shows": "Dollar volume this week was 1.7x its 50-day average, while money moved into it.",
       "why_look": "Heavy volume means big players are active; check the news for why.",
       "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
     }
