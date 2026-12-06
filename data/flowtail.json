@@ -4,14 +4,6 @@
    "sym": "XLK",
    "sector": "Tech",
    "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 99.25,
-   "y": 102.64
-  },
-  {
-   "sym": "XLK",
-   "sector": "Tech",
-   "weeks_ago": 3,
    "date": "2026-11-05",
    "x": 89.89,
    "y": 90.64
@@ -19,7 +11,7 @@
   {
    "sym": "XLK",
    "sector": "Tech",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 93.7,
    "y": 103.81
@@ -27,7 +19,7 @@
   {
    "sym": "XLK",
    "sector": "Tech",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 92.39,
    "y": 98.69
@@ -35,23 +27,23 @@
   {
    "sym": "XLK",
    "sector": "Tech",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 91.44,
    "y": 99.05
   },
   {
-   "sym": "XLC",
-   "sector": "Communication",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 91.03,
-   "y": 94.38
+   "sym": "XLK",
+   "sector": "Tech",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 93.0,
+   "y": 101.56
   },
   {
    "sym": "XLC",
    "sector": "Communication",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 99.23,
    "y": 108.2
@@ -59,7 +51,7 @@
   {
    "sym": "XLC",
    "sector": "Communication",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 99.25,
    "y": 100.02
@@ -67,7 +59,7 @@
   {
    "sym": "XLC",
    "sector": "Communication",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 100.42,
    "y": 101.17
@@ -75,23 +67,23 @@
   {
    "sym": "XLC",
    "sector": "Communication",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 103.5,
    "y": 103.08
   },
   {
-   "sym": "XLY",
-   "sector": "Consumer discretionary",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 102.36,
-   "y": 100.51
+   "sym": "XLC",
+   "sector": "Communication",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 103.94,
+   "y": 100.44
   },
   {
    "sym": "XLY",
    "sector": "Consumer discretionary",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 108.53,
    "y": 106.17
@@ -99,7 +91,7 @@
   {
    "sym": "XLY",
    "sector": "Consumer discretionary",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 106.93,
    "y": 98.41
@@ -107,7 +99,7 @@
   {
    "sym": "XLY",
    "sector": "Consumer discretionary",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 107.93,
    "y": 100.99
@@ -115,23 +107,23 @@
   {
    "sym": "XLY",
    "sector": "Consumer discretionary",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 108.63,
    "y": 100.7
   },
   {
-   "sym": "XLF",
-   "sector": "Financials",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 101.52,
-   "y": 100.04
+   "sym": "XLY",
+   "sector": "Consumer discretionary",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 107.28,
+   "y": 98.65
   },
   {
    "sym": "XLF",
    "sector": "Financials",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 107.47,
    "y": 105.95
@@ -139,7 +131,7 @@
   {
    "sym": "XLF",
    "sector": "Financials",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 105.03,
    "y": 97.56
@@ -147,7 +139,7 @@
   {
    "sym": "XLF",
    "sector": "Financials",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 105.68,
    "y": 100.65
@@ -155,23 +147,23 @@
   {
    "sym": "XLF",
    "sector": "Financials",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 106.27,
    "y": 100.59
   },
   {
-   "sym": "XLI",
-   "sector": "Industrials",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 99.3,
-   "y": 102.2
+   "sym": "XLF",
+   "sector": "Financials",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 104.21,
+   "y": 97.94
   },
   {
    "sym": "XLI",
    "sector": "Industrials",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 100.04,
    "y": 100.75
@@ -179,7 +171,7 @@
   {
    "sym": "XLI",
    "sector": "Industrials",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 101.23,
    "y": 101.18
@@ -187,7 +179,7 @@
   {
    "sym": "XLI",
    "sector": "Industrials",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 102.03,
    "y": 100.8
@@ -195,23 +187,23 @@
   {
    "sym": "XLI",
    "sector": "Industrials",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 102.76,
    "y": 100.74
   },
   {
-   "sym": "XLE",
-   "sector": "Energy",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 105.78,
-   "y": 99.92
+   "sym": "XLI",
+   "sector": "Industrials",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 105.46,
+   "y": 102.7
   },
   {
    "sym": "XLE",
    "sector": "Energy",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 98.99,
    "y": 93.21
@@ -219,7 +211,7 @@
   {
    "sym": "XLE",
    "sector": "Energy",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 100.0,
    "y": 101.01
@@ -227,7 +219,7 @@
   {
    "sym": "XLE",
    "sector": "Energy",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 99.99,
    "y": 99.99
@@ -235,23 +227,23 @@
   {
    "sym": "XLE",
    "sector": "Energy",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 99.59,
    "y": 99.6
   },
   {
-   "sym": "XLB",
-   "sector": "Materials",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 102.79,
-   "y": 100.96
+   "sym": "XLE",
+   "sector": "Energy",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 101.15,
+   "y": 101.56
   },
   {
    "sym": "XLB",
    "sector": "Materials",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 107.36,
    "y": 104.57
@@ -259,7 +251,7 @@
   {
    "sym": "XLB",
    "sector": "Materials",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 103.77,
    "y": 96.41
@@ -267,7 +259,7 @@
   {
    "sym": "XLB",
    "sector": "Materials",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 103.38,
    "y": 99.61
@@ -275,23 +267,23 @@
   {
    "sym": "XLB",
    "sector": "Materials",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 106.63,
    "y": 103.25
   },
   {
-   "sym": "XLV",
-   "sector": "Health care",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 106.78,
-   "y": 100.11
+   "sym": "XLB",
+   "sector": "Materials",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 106.68,
+   "y": 100.05
   },
   {
    "sym": "XLV",
    "sector": "Health care",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 111.65,
    "y": 104.88
@@ -299,7 +291,7 @@
   {
    "sym": "XLV",
    "sector": "Health care",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 108.54,
    "y": 96.89
@@ -307,7 +299,7 @@
   {
    "sym": "XLV",
    "sector": "Health care",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 107.04,
    "y": 98.5
@@ -315,23 +307,23 @@
   {
    "sym": "XLV",
    "sector": "Health care",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 107.63,
    "y": 100.59
   },
   {
-   "sym": "XLP",
-   "sector": "Consumer staples",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 104.08,
-   "y": 96.8
+   "sym": "XLV",
+   "sector": "Health care",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 107.04,
+   "y": 99.41
   },
   {
    "sym": "XLP",
    "sector": "Consumer staples",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 112.29,
    "y": 108.21
@@ -339,7 +331,7 @@
   {
    "sym": "XLP",
    "sector": "Consumer staples",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 107.53,
    "y": 95.24
@@ -347,7 +339,7 @@
   {
    "sym": "XLP",
    "sector": "Consumer staples",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 110.75,
    "y": 103.22
@@ -355,23 +347,23 @@
   {
    "sym": "XLP",
    "sector": "Consumer staples",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 110.53,
    "y": 99.78
   },
   {
-   "sym": "XLU",
-   "sector": "Utilities",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 103.07,
-   "y": 100.19
+   "sym": "XLP",
+   "sector": "Consumer staples",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 108.85,
+   "y": 98.32
   },
   {
    "sym": "XLU",
    "sector": "Utilities",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 108.35,
    "y": 105.28
@@ -379,7 +371,7 @@
   {
    "sym": "XLU",
    "sector": "Utilities",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 105.65,
    "y": 97.3
@@ -387,7 +379,7 @@
   {
    "sym": "XLU",
    "sector": "Utilities",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 109.05,
    "y": 103.4
@@ -395,23 +387,23 @@
   {
    "sym": "XLU",
    "sector": "Utilities",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 107.86,
    "y": 98.81
   },
   {
-   "sym": "XLRE",
-   "sector": "Real estate",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 100.63,
-   "y": 101.04
+   "sym": "XLU",
+   "sector": "Utilities",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 108.08,
+   "y": 100.22
   },
   {
    "sym": "XLRE",
    "sector": "Real estate",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 108.78,
    "y": 108.16
@@ -419,7 +411,7 @@
   {
    "sym": "XLRE",
    "sector": "Real estate",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 105.17,
    "y": 96.39
@@ -427,7 +419,7 @@
   {
    "sym": "XLRE",
    "sector": "Real estate",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 107.04,
    "y": 101.87
@@ -435,23 +427,23 @@
   {
    "sym": "XLRE",
    "sector": "Real estate",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 107.54,
    "y": 100.5
   },
   {
-   "sym": "SMH",
-   "sector": "Semiconductors",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 97.75,
-   "y": 106.43
+   "sym": "XLRE",
+   "sector": "Real estate",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 107.22,
+   "y": 99.68
   },
   {
    "sym": "SMH",
    "sector": "Semiconductors",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 82.48,
    "y": 84.73
@@ -459,7 +451,7 @@
   {
    "sym": "SMH",
    "sector": "Semiconductors",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 90.38,
    "y": 107.9
@@ -467,7 +459,7 @@
   {
    "sym": "SMH",
    "sector": "Semiconductors",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 86.53,
    "y": 96.15
@@ -475,23 +467,23 @@
   {
    "sym": "SMH",
    "sector": "Semiconductors",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 85.11,
    "y": 98.58
   },
   {
-   "sym": "VXUS",
-   "sector": "International (ex-US)",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 97.43,
-   "y": 100.79
+   "sym": "SMH",
+   "sector": "Semiconductors",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 87.18,
+   "y": 102.07
   },
   {
    "sym": "VXUS",
    "sector": "International (ex-US)",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 99.23,
    "y": 101.8
@@ -499,7 +491,7 @@
   {
    "sym": "VXUS",
    "sector": "International (ex-US)",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 98.63,
    "y": 99.4
@@ -507,7 +499,7 @@
   {
    "sym": "VXUS",
    "sector": "International (ex-US)",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 98.81,
    "y": 100.18
@@ -515,23 +507,23 @@
   {
    "sym": "VXUS",
    "sector": "International (ex-US)",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 99.51,
    "y": 100.71
   },
   {
-   "sym": "VWO",
-   "sector": "Emerging markets",
-   "weeks_ago": 4,
-   "date": "2026-10-29",
-   "x": 94.81,
-   "y": 99.38
+   "sym": "VXUS",
+   "sector": "International (ex-US)",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 101.05,
+   "y": 101.54
   },
   {
    "sym": "VWO",
    "sector": "Emerging markets",
-   "weeks_ago": 3,
+   "weeks_ago": 4,
    "date": "2026-11-05",
    "x": 96.02,
    "y": 101.2
@@ -539,7 +531,7 @@
   {
    "sym": "VWO",
    "sector": "Emerging markets",
-   "weeks_ago": 2,
+   "weeks_ago": 3,
    "date": "2026-11-12",
    "x": 97.23,
    "y": 101.21
@@ -547,7 +539,7 @@
   {
    "sym": "VWO",
    "sector": "Emerging markets",
-   "weeks_ago": 1,
+   "weeks_ago": 2,
    "date": "2026-11-19",
    "x": 96.65,
    "y": 99.42
@@ -555,10 +547,18 @@
   {
    "sym": "VWO",
    "sector": "Emerging markets",
-   "weeks_ago": 0,
+   "weeks_ago": 1,
    "date": "2026-11-27",
    "x": 98.17,
    "y": 101.52
+  },
+  {
+   "sym": "VWO",
+   "sector": "Emerging markets",
+   "weeks_ago": 0,
+   "date": "2026-12-04",
+   "x": 99.0,
+   "y": 100.83
   }
  ],
  "meta": [
@@ -568,11 +568,11 @@
   },
   {
    "label": "Closes as of",
-   "value": "2026-11-27"
+   "value": "2026-12-04"
   },
   {
    "label": "Built",
-   "value": "2026-11-29T23:00:39+00:00"
+   "value": "2026-12-06T23:00:40+00:00"
   },
   {
    "label": "Made by",

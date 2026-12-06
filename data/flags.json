@@ -4,44 +4,44 @@
    "id": "1",
    "sym": "XLK",
    "name": "Tech",
-   "flag": "Correction, still falling behind",
-   "shows": "21% below its 1-year high and still losing ground to the S&P 500.",
-   "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-   "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
+   "flag": "Beaten down, starting to turn",
+   "shows": "20% below its 1-year high, but gaining on the S&P 500 this week (+0.5 pts).",
+   "why_look": "Some investors research areas that fell hard once they start to recover.",
+   "risk": "A one-week bounce often fails; the longer downtrend is still in place."
   },
   {
    "id": "2",
-   "sym": "XLK",
-   "name": "Tech",
+   "sym": "XLY",
+   "name": "Consumer discretionary",
+   "flag": "Leader losing speed",
+   "shows": "Beat the S&P 500 by 9.9 pts over 3 months, but that lead stopped growing this week.",
+   "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
+   "risk": "Leaders often pause and then resume; one week is not a trend."
+  },
+  {
+   "id": "3",
+   "sym": "XLY",
+   "name": "Consumer discretionary",
    "flag": "Left out of the move",
-   "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (-2.1 pts).",
+   "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (+0.0 pts).",
    "why_look": "Shows where money is not going right now; useful to know before adding exposure here.",
    "risk": "Cyclical sectors can turn quickly if the mood changes."
   },
   {
-   "id": "3",
-   "sym": "XLK",
-   "name": "Tech",
-   "flag": "Heavy trading",
-   "shows": "Dollar volume this week was 1.6x its 50-day average, while money moved out of it.",
-   "why_look": "Heavy volume means big players are active; check the news for why.",
-   "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
-  },
-  {
    "id": "4",
-   "sym": "XLY",
-   "name": "Consumer discretionary",
-   "flag": "Strong and still gaining",
-   "shows": "Ahead of the S&P 500 over 3 months (+7.7 pts) and money moved in at a moderate pace this week.",
-   "why_look": "Momentum: money is still arriving.",
-   "risk": "Arriving late to a strong move risks buying near a peak."
+   "sym": "XLF",
+   "name": "Financials",
+   "flag": "Left out of the move",
+   "shows": "Money is leaning defensive, and this cyclical sector saw little inflow this week (-1.2 pts).",
+   "why_look": "Shows where money is not going right now; useful to know before adding exposure here.",
+   "risk": "Cyclical sectors can turn quickly if the mood changes."
   },
   {
    "id": "5",
-   "sym": "XLF",
-   "name": "Financials",
+   "sym": "XLI",
+   "name": "Industrials",
    "flag": "Strong and still gaining",
-   "shows": "Ahead of the S&P 500 over 3 months (+3.7 pts) and money moved in at a moderate pace this week.",
+   "shows": "Ahead of the S&P 500 over 3 months (+2.8 pts) and money moved in quickly this week.",
    "why_look": "Momentum: money is still arriving.",
    "risk": "Arriving late to a strong move risks buying near a peak."
   },
@@ -49,17 +49,17 @@
    "id": "6",
    "sym": "XLE",
    "name": "Energy",
-   "flag": "Correction, still falling behind",
-   "shows": "12% below its 1-year high and still losing ground to the S&P 500.",
-   "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-   "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
+   "flag": "Strong and still gaining",
+   "shows": "Ahead of the S&P 500 over 3 months (+3.7 pts) and money moved in quickly this week.",
+   "why_look": "Momentum: money is still arriving.",
+   "risk": "Arriving late to a strong move risks buying near a peak."
   },
   {
    "id": "7",
    "sym": "XLB",
    "name": "Materials",
    "flag": "Strong and still gaining",
-   "shows": "Ahead of the S&P 500 over 3 months (+3.4 pts) and money moved in quickly this week.",
+   "shows": "Ahead of the S&P 500 over 3 months (+5.8 pts) and money moved in at a moderate pace this week.",
    "why_look": "Momentum: money is still arriving.",
    "risk": "Arriving late to a strong move risks buying near a peak."
   },
@@ -67,91 +67,55 @@
    "id": "8",
    "sym": "XLV",
    "name": "Health care",
-   "flag": "Strong and still gaining",
-   "shows": "Ahead of the S&P 500 over 3 months (+12.9 pts) and money moved in quickly this week.",
-   "why_look": "Momentum: money is still arriving.",
-   "risk": "Arriving late to a strong move risks buying near a peak."
+   "flag": "Leader losing speed",
+   "shows": "Beat the S&P 500 by 13.6 pts over 3 months, but that lead stopped growing this week.",
+   "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
+   "risk": "Leaders often pause and then resume; one week is not a trend."
   },
   {
    "id": "9",
    "sym": "XLP",
    "name": "Consumer staples",
    "flag": "Leader losing speed",
-   "shows": "Beat the S&P 500 by 13.8 pts over 3 months, but that lead stopped growing this week.",
+   "shows": "Beat the S&P 500 by 15.0 pts over 3 months, but that lead stopped growing this week.",
    "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
    "risk": "Leaders often pause and then resume; one week is not a trend."
   },
   {
    "id": "10",
-   "sym": "XLP",
-   "name": "Consumer staples",
-   "flag": "Heavy trading",
-   "shows": "Dollar volume this week was 1.4x its 50-day average, while money moved into it.",
-   "why_look": "Heavy volume means big players are active; check the news for why.",
-   "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
+   "sym": "XLU",
+   "name": "Utilities",
+   "flag": "Strong and still gaining",
+   "shows": "Ahead of the S&P 500 over 3 months (+8.6 pts) and money moved in at a moderate pace this week.",
+   "why_look": "Momentum: money is still arriving.",
+   "risk": "Arriving late to a strong move risks buying near a peak."
   },
   {
    "id": "11",
-   "sym": "XLU",
-   "name": "Utilities",
+   "sym": "XLRE",
+   "name": "Real estate",
    "flag": "Leader losing speed",
-   "shows": "Beat the S&P 500 by 7.7 pts over 3 months, but that lead stopped growing this week.",
+   "shows": "Beat the S&P 500 by 6.5 pts over 3 months, but that lead stopped growing this week.",
    "why_look": "A fading leader is where rotation out often begins; watch whether it keeps fading.",
    "risk": "Leaders often pause and then resume; one week is not a trend."
   },
   {
    "id": "12",
-   "sym": "XLRE",
-   "name": "Real estate",
-   "flag": "Strong and still gaining",
-   "shows": "Ahead of the S&P 500 over 3 months (+4.6 pts) and money moved in at a moderate pace this week.",
-   "why_look": "Momentum: money is still arriving.",
-   "risk": "Arriving late to a strong move risks buying near a peak."
+   "sym": "SMH",
+   "name": "Semiconductors",
+   "flag": "Beaten down, starting to turn",
+   "shows": "34% below its 1-year high, but gaining on the S&P 500 this week (+0.2 pts).",
+   "why_look": "Some investors research areas that fell hard once they start to recover.",
+   "risk": "A one-week bounce often fails; the longer downtrend is still in place."
   },
   {
    "id": "13",
-   "sym": "SMH",
-   "name": "Semiconductors",
-   "flag": "Correction, still falling behind",
-   "shows": "34% below its 1-year high and still losing ground to the S&P 500.",
-   "why_look": "Worth re-checking the reasons if you already own it or plan to.",
-   "risk": "Buying a falling sector early is a common way to lose money; nothing here says it has bottomed."
-  },
-  {
-   "id": "14",
-   "sym": "VXUS",
-   "name": "International (ex-US)",
-   "flag": "Beaten down, starting to turn",
-   "shows": "10% below its 1-year high, but gaining on the S&P 500 this week (+0.3 pts).",
-   "why_look": "Some investors research areas that fell hard once they start to recover.",
-   "risk": "A one-week bounce often fails; the longer downtrend is still in place."
-  },
-  {
-   "id": "15",
-   "sym": "VXUS",
-   "name": "International (ex-US)",
-   "flag": "Heavy trading",
-   "shows": "Dollar volume this week was 1.4x its 50-day average, while money moved into it.",
-   "why_look": "Heavy volume means big players are active; check the news for why.",
-   "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
-  },
-  {
-   "id": "16",
    "sym": "VWO",
    "name": "Emerging markets",
    "flag": "Beaten down, starting to turn",
-   "shows": "12% below its 1-year high, but gaining on the S&P 500 this week (+1.0 pts).",
+   "shows": "12% below its 1-year high, but gaining on the S&P 500 this week (+0.3 pts).",
    "why_look": "Some investors research areas that fell hard once they start to recover.",
    "risk": "A one-week bounce often fails; the longer downtrend is still in place."
-  },
-  {
-   "id": "17",
-   "sym": "VWO",
-   "name": "Emerging markets",
-   "flag": "Heavy trading",
-   "shows": "Dollar volume this week was 1.7x its 50-day average, while money moved into it.",
-   "why_look": "Heavy volume means big players are active; check the news for why.",
-   "risk": "Heavy volume can mean buying or selling; it does not tell you which way it goes next."
   }
  ],
  "meta": [
@@ -161,11 +125,11 @@
   },
   {
    "label": "Closes as of",
-   "value": "2026-11-27"
+   "value": "2026-12-04"
   },
   {
    "label": "Built",
-   "value": "2026-11-29T23:00:39+00:00"
+   "value": "2026-12-06T23:00:40+00:00"
   },
   {
    "label": "Made by",
