@@ -1,17 +1,17 @@
 {
  "rows": [
   {
-   "as_of": "2026-12-04",
-   "leaders": "Consumer staples, Health care, Consumer discretionary",
-   "laggards": "Financials, Communication, Tech",
+   "as_of": "2026-12-11",
+   "leaders": "Health care, Consumer staples, Consumer discretionary",
+   "laggards": "Financials, Energy, Tech",
    "defensive_in_top3": 2,
    "pattern": "defensive",
-   "above_50d": 9,
-   "above_200d": 8,
+   "above_50d": 3,
+   "above_200d": 3,
    "sectors": 11,
-   "regime_lean": "rates stay high",
-   "regime_high": 5,
-   "regime_fall": 1,
+   "regime_lean": "no clear lean",
+   "regime_high": 3,
+   "regime_fall": 3,
    "regime_signals": 6
   }
  ],
@@ -22,11 +22,11 @@
   },
   {
    "label": "Closes as of",
-   "value": "2026-12-04"
+   "value": "2026-12-11"
   },
   {
    "label": "Built",
-   "value": "2026-12-06T23:00:40+00:00"
+   "value": "2026-12-13T23:00:37+00:00"
   },
   {
    "label": "Made by",
